@@ -15,6 +15,7 @@ import type { ClubEvent, Workshop } from "./types";
 
 export * from "./types";
 export * from "./semester";
+export * from "./filter-workshops";
 
 // Every workshop, in no particular order. Sorting and filtering go in their
 // own helpers (see the Sprint 2 tickets).
